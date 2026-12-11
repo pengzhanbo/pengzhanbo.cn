@@ -10,7 +10,12 @@ export default defineThemeConfig({
   collections,
 
   readerPreferences,
-  feed: { perCollection: true, formats: ['atom', 'rss', 'json'] },
+  feed: {
+    formats: ['atom', 'rss', 'json'],
+    linkTag: true,
+    perCollection: true,
+    includeDocCollections: true,
+  },
 
   profile: {
     name: '鹏展博',

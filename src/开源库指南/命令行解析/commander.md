@@ -80,7 +80,7 @@ program
   .argument('<port>', '端口号', (val) => {
     const port = Number.parseInt(val)
     if (Number.isNaN(port))
-      throw new Error('无效端口')
+      throw new TypeError('无效端口')
     return port
   })
 ```
