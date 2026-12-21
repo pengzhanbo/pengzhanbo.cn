@@ -171,10 +171,13 @@ apps: # AI 应用，模型在线对话
   - name: 百度搭子
     logo: /images/ai/apps/dumate.png
     url: https://www.dumate.cn/
+    border: true
+    padding: 5
   - name: WorkBuddy
     logo: /images/ai/apps/workbuddy.svg
     url: https://www.workbuddy.ai/
     border: true
+    padding: 5
   - name: ima
     logo: /images/ai/apps/ima.svg
     url: https://ima.qq.com/
@@ -182,9 +185,13 @@ apps: # AI 应用，模型在线对话
   - name: 蚂蚁阿福
     logo: /images/ai/apps/antafu.png
     url: https://www.antafu.com/
+    border: true
+    padding: 5
   - name: Manus
     logo: /images/ai/apps/manus.png
     url: https://manus.im/
+    border: true
+    padding: 5
   - name: Microsoft Copilot
     logo: /images/ai/apps/microsoft-copilot.ico
     url: https://copilot.microsoft.com/
@@ -437,6 +444,7 @@ marketplace:  # 模型市场、聚合平台
     logo: /images/ai/providers/sambanova.png
     url: https://sambanova.ai/
     border: true
+    padding: 5
 
 searches: # AI 搜索
   - name: 夸克
@@ -508,8 +516,6 @@ developmentPlatforms: # 开发平台
   - name: OpenHands
     logo: /images/ai/apps/openhands.svg
     url: https://github.com/OpenHands/OpenHands
-    border: true
-    padding: 5
 
 vibeCoding: # 应用生成 / Vibe Coding
   - name: Lovable
@@ -523,9 +529,13 @@ vibeCoding: # 应用生成 / Vibe Coding
   - name: Replit
     logo: /images/ai/apps/replit.png
     url: https://replit.com/
+    border: true
+    padding: 5
   - name: 秒哒
     logo: /images/ai/apps/miaoda.png
     url: https://www.miaoda.cn/
+    border: true
+    padding: 5
 
 audios: # 语音模型
   - name: 星火认知
@@ -578,8 +588,6 @@ musics: # 音乐模型
   - name: StableAudio
     logo: https://stableaudio.com/favicon.ico
     url: https://stableaudio.com/
-    border: true
-    padding: 5
   - name: Mubert
     logo: https://mubert.com/apple-icon-76x76.png
     url: https://mubert.com/
@@ -632,6 +640,7 @@ visionImages:  # 视觉——图像模型
     logo: /images/ai/apps/brandstudio.png
     url: https://brandstudio.com/
     border: true
+    padding: 5
   - name: ClipDrop
     logo: https://clipdrop.co/favicon.ico
     url: https://clipdrop.co/
@@ -697,8 +706,6 @@ visionImages:  # 视觉——图像模型
   - name: Leonardo
     logo: https://leonardo.ai/images/leonardo_favicon.png
     url: https://leonardo.ai/
-    border: true
-    padding: 5
   - name: FLUX (Black Forest Labs)
     logo: /images/ai/apps/flux.png
     url: https://bfl.ai/
@@ -751,6 +758,7 @@ visionVideos: # 视觉——视频模型
   - name: Viggle
     logo: https://viggle.ai/favicon.ico
     url: https://viggle.ai/
+    border: true
   - name: 可灵 AI
     logo: /images/ai/apps/kling.png
     url: https://klingai.com/
@@ -763,6 +771,8 @@ visionVideos: # 视觉——视频模型
   - name: 通义万相
     logo: /images/ai/apps/wan.ico
     url: https://tongyi.aliyun.com/wan/
+    border: true
+    padding: 5
   - name: PixVerse
     logo: /images/ai/apps/pixverse.png
     url: https://pixverse.ai/
@@ -870,6 +880,8 @@ designs: # 视觉 —— 设计
   - name: Lovart
     logo: /images/ai/apps/lovart.ico
     url: https://www.lovart.ai/
+    border: true
+    padding: 5
   - name: 腾讯妙境 Miora
     logo: /images/ai/apps/miora.png
     url: https://miora.design/
@@ -1221,7 +1233,7 @@ AI 模型网页版对话应用，通常免费使用
   { name: 'Devin Desktop', logo: '/images/ai/apps/devin.png', url: 'https://devin.ai/desktop', border: true },
   { name: 'Trae', logo: 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/favicon.png', url: 'https://www.trae.cn/' },
   { name: 'WorkBuddy Code', logo: '/images/ai/apps/workbuddy-code.ico', url: 'https://workbuddy-code.com/' },
-  { name: 'Google Antigravity', logo: '/images/ai/apps/antigravity.png', url: 'https://antigravity.google/' },
+  { name: 'Google Antigravity', logo: '/images/ai/apps/antigravity.png', url: 'https://antigravity.google/', border: true },
   { name: 'Kiro', logo: '/images/ai/apps/kiro.png', url: 'https://kiro.dev/', border: true },
   { name: 'ZCode', logo: 'https://zcode.z.ai/favicon-192x192.png', url: 'https://zcode.z.ai/cn' },
   { name: 'Zed', logo: 'https://zed.dev/favicon_black_64.png', url: 'https://zed.dev/' },
