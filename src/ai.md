@@ -10,52 +10,49 @@ apps: # AI 应用，模型在线对话
     url: https://chat.deepseek.com/
   - name: ChatGPT
     logo: /images/ai/providers/openai.png
-    url: https://chat.openai.com/
+    url: https://chatgpt.com/
   - name: Gemini
     logo: /images/ai/apps/gemini.png
     url: https://gemini.google.com/
-  - name: 万知
-    logo: /images/ai/apps/wanzhi.jpg
-    url: https://www.wanzhi.com/
-  - name: 智普
+  - name: 智谱
     logo: /images/ai/providers/zhipu.png
     url: https://chatglm.cn/main/alltoolsdetail
     border: true
   - name: Kimi
     logo: /images/ai/apps/kimi.webp
-    url: https://kimi.moonshot.cn/
-  - name: 百小应
+    url: https://www.kimi.com/
+  - name: 百小医
     logo: /images/ai/apps/baixiaoying.webp
-    url: https://ying.baichuan-ai.com/chat
-  - name: 通义千问
+    url: https://yi.baichuan-ai.com/chat
+  - name: 千问
     logo: /images/ai/models/qwen.png
-    url: https://www.tongyi.com/
+    url: https://www.qianwen.com/
   - name: 阶跃 AI
     logo: /images/ai/apps/stepfun.png
-    url: https://stepfun.com
+    url: https://www.stepfun.com/
     border: true
   - name: 豆包
     logo: /images/ai/apps/doubao.png
     url: https://www.doubao.com/chat/
-  - name: Cici
+  - name: Dola
     logo: /images/ai/apps/cici.webp
-    url: https://www.cici.com/chat/
-  - name: 海螺
+    url: https://www.dola.com/chat/
+  - name: MiniMax
     logo: /images/ai/models/hailuo.png
-    url: https://chat.minimaxi.com/
+    url: https://agent.minimax.cn/
     border: true
   - name: Groq
-    logo: /images/ai/providers/grok.png
+    logo: /images/ai/providers/groq.png
     url: https://chat.groq.com/
   - name: Claude
     logo: /images/ai/models/claude.png
     url: https://claude.ai/
-  - name: 文心一言
+  - name: 文心助手
     logo: /images/ai/apps/baidu-ai.png
-    url: https://yiyan.baidu.com/
+    url: https://wenxin.baidu.com/
   - name: 腾讯元宝
     logo: /images/ai/apps/yuanbao.webp
-    url: https://yuanbao.tencent.com/chat
+    url: https://yuanbao.tencent.com/
     border: true
   - name: 商量
     logo: /images/ai/apps/sensetime.png
@@ -71,9 +68,6 @@ apps: # AI 应用，模型在线对话
   - name: Perplexity
     logo: /images/ai/apps/perplexity.webp
     url: https://www.perplexity.ai/
-  - name: DEVV_
-    logo: /images/ai/apps/devv.png
-    url: https://devv.ai/
   - name: 天工
     logo: /images/ai/apps/tiangong.png
     url: https://www.tiangong.cn
@@ -95,7 +89,7 @@ apps: # AI 应用，模型在线对话
     padding: 5
   - name: GitHub Copilot
     logo: /images/ai/apps/github-copilot.webp
-    url: https://github.com/copilot
+    url: https://github.com/features/copilot
   - name: Genspark
     logo: /images/ai/apps/genspark.jpg
     url: https://www.genspark.ai
@@ -106,9 +100,9 @@ apps: # AI 应用，模型在线对话
   - name: Grok / X
     logo: /images/ai/apps/grok-x.png
     url: https://x.com/i/grok
-  - name: QwenLM
+  - name: Qwen
     logo: /images/ai/apps/qwenlm.webp
-    url: https://qwenlm.ai
+    url: https://chat.qwen.ai/
   - name: Flowith
     logo: /images/ai/apps/flowith.svg
     url: https://www.flowith.io/
@@ -123,12 +117,12 @@ apps: # AI 应用，模型在线对话
     logo: /images/ai/apps/xiaoyi.webp
     url: https://xiaoyi.huawei.com/chat/
     border: true
-  - name: NotebookLM
+  - name: Gemini Notebook
     logo: /images/ai/apps/notebooklm.svg
-    url: https://notebooklm.google.com
+    url: https://notebook.google.com/
   - name: WPS 灵犀
     logo: /images/ai/apps/wpslingxi.webp
-    url: https://copilot.wps.cn/
+    url: https://lingxi.kdocs.cn/
   - name: LeChat
     logo: /images/ai/apps/lechat.png
     url: https://chat.mistral.ai/chat
@@ -136,10 +130,6 @@ apps: # AI 应用，模型在线对话
   - name: Abacus
     logo: /images/ai/apps/abacus.webp
     url: https://apps.abacus.ai/chatllm
-  - name: Lambda Chat
-    logo: /images/ai/apps/lambdachat.webp
-    url: https://lambda.chat
-    border: true
   - name: Monica
     logo: /images/ai/apps/monica.webp
     url: https://monica.im/home/
@@ -168,13 +158,40 @@ apps: # AI 应用，模型在线对话
     url: https://ling.tbox.cn/chat
     border: true
     padding: 5
-  - name: HuggingChat
-    logo: /images/ai/apps/huggingchat.svg
-    url: https://huggingface.co/chat/
+  - name: Xiaomi MiMo Studio
+    logo: /images/ai/apps/mimo.png
+    url: https://mimo.mi.com/studio/
     border: true
-  - name: 小米 MIMO
-    logo: https://aistudio.xiaomimimo.com/favicon.0619b0d2.png
-    url: https://aistudio.xiaomimimo.com/
+  - name: 夸克
+    logo: /images/ai/apps/quark.png
+    url: https://www.quark.cn/
+  - name: 豆包工作
+    logo: /images/ai/apps/doubao.png
+    url: https://www.doubao.com/work
+  - name: 百度搭子
+    logo: /images/ai/apps/dumate.png
+    url: https://www.dumate.cn/
+  - name: WorkBuddy
+    logo: /images/ai/apps/workbuddy.svg
+    url: https://www.workbuddy.ai/
+    border: true
+  - name: ima
+    logo: /images/ai/apps/ima.svg
+    url: https://ima.qq.com/
+    border: true
+  - name: 蚂蚁阿福
+    logo: /images/ai/apps/antafu.png
+    url: https://www.antafu.com/
+  - name: Manus
+    logo: /images/ai/apps/manus.png
+    url: https://manus.im/
+  - name: Microsoft Copilot
+    logo: /images/ai/apps/microsoft-copilot.ico
+    url: https://copilot.microsoft.com/
+    border: true
+  - name: Meta AI
+    logo: /images/ai/apps/meta-ai.ico
+    url: https://www.meta.ai/
     border: true
 
 providers: # AI 服务商 （直供）
@@ -202,13 +219,10 @@ providers: # AI 服务商 （直供）
   - name: 360 智脑
     logo: /images/ai/models/360.png
     url: https://ai.360.cn/ai
-  - name: 腾讯混元
-    logo: /images/ai/models/hunyuan.png
-    url: https://cloud.tencent.com/product/tclm
   - name: 英伟达
     logo: /images/ai/providers/nvidia.png
     url: https://build.nvidia.com/explore/discover
-  - name: Grok
+  - name: xAI
     logo: /images/ai/providers/grok.png
     url: https://x.ai/
   - name: Mistral
@@ -227,9 +241,9 @@ providers: # AI 服务商 （直供）
     url: https://www.voyageai.com/
     border: true
     padding: 5
-  - name: Google Vertex
+  - name: Google Gemini Platform
     logo: /images/ai/providers/vertexai.svg
-    url: https://cloud.google.com/vertex-ai?hl=zh_cn
+    url: https://cloud.google.com/gemini/platform?hl=zh_cn
     border: true
     padding: 5
   - name: LongCat
@@ -237,6 +251,18 @@ providers: # AI 服务商 （直供）
     url: https://longcat.chat/
     border: true
     padding: 5
+  - name: Meta
+    logo: /images/ai/providers/meta.ico
+    url: https://ai.meta.com/
+    border: true
+  - name: Cohere
+    logo: /images/ai/providers/cohere.png
+    url: https://cohere.com/
+    border: true
+  - name: Cerebras
+    logo: /images/ai/providers/cerebras.png
+    url: https://www.cerebras.ai/
+    border: true
 
 marketplace:  # 模型市场、聚合平台
   - name: 硅基流动
@@ -319,15 +345,11 @@ marketplace:  # 模型市场、聚合平台
     border: true
   - name: 无问芯穹
     logo: /images/ai/providers/infini.png
-    url: https://cloud.infini-ai.com/platform/ai
+    url: https://www.infinigence-ai.com/
     border: true
   - name: Azure OpenAI
     logo: /images/ai/models/microsoft.png
     url: https://azure.microsoft.com/en-us/products/ai-foundry/models/openai/
-  - name: Github Models
-    logo: /images/ai/providers/github.png
-    url: https://azure.microsoft.com/en-us/products/ai-foundry/models/openai/
-    border: true
   - name: DMX API
     logo: /images/ai/providers/DMXAPI.png
     url: https://www.dmxapi.cn/
@@ -352,7 +374,7 @@ marketplace:  # 模型市场、聚合平台
     border: true
   - name: MiniMax
     logo: /images/ai/providers/minimax.png
-    url: https://platform.minimaxi.com/
+    url: https://platform.minimax.cn/
   - name: Groq
     logo: /images/ai/providers/groq.png
     url: https://groq.com/
@@ -366,9 +388,9 @@ marketplace:  # 模型市场、聚合平台
   - name: Hyperbolic
     logo: /images/ai/providers/hyperbolic.png
     url: https://app.hyperbolic.ai/
-  - name: gitee AI
+  - name: 模力方舟（Gitee AI）
     logo: /images/ai/providers/gitee-ai.png
-    url: https://ai.gitee.com/
+    url: https://moark.com/
     border: true
   - name: 魔搭
     logo: /images/ai/providers/modelscope.png
@@ -381,6 +403,10 @@ marketplace:  # 模型市场、聚合平台
     logo: /images/ai/providers/tencent-cloud-ti.png
     url: https://cloud.tencent.com/product/ti
     border: true
+  - name: 腾讯云 TokenHub
+    logo: /images/ai/models/hunyuan.png
+    url: https://cloud.tencent.com/product/tokenhub
+    border: true
   - name: Github
     logo: /images/ai/providers/github.png
     url: https://github.com/marketplace?type=models
@@ -391,13 +417,31 @@ marketplace:  # 模型市场、聚合平台
   - name: AWS Bedrock
     logo: /images/ai/providers/aws-bedrock.webp
     url: https://aws.amazon.com/cn/bedrock/
+  - name: Replicate
+    logo: /images/ai/providers/replicate.png
+    url: https://replicate.com/
+    border: true
+  - name: DeepInfra
+    logo: /images/ai/providers/deepinfra.png
+    url: https://deepinfra.com/
+    border: true
+  - name: Nebius
+    logo: /images/ai/providers/nebius.png
+    url: https://nebius.com/
+    border: true
+  - name: Novita AI
+    logo: /images/ai/providers/novita.png
+    url: https://novita.ai/
+    border: true
+  - name: SambaNova
+    logo: /images/ai/providers/sambanova.png
+    url: https://sambanova.ai/
+    border: true
 
 searches: # AI 搜索
-  - name: 百度 AI 搜索
-    logo: /images/ai/apps/baidu-ai-search.webp
-    url: https://chat.baidu.com/
-    border: true
-    padding: 5
+  - name: 夸克
+    logo: /images/ai/apps/quark.png
+    url: https://www.quark.cn/
   - name: 秘塔 AI 搜索
     logo: /images/ai/apps/metaso.webp
     url: https://metaso.cn/
@@ -405,14 +449,22 @@ searches: # AI 搜索
     logo: /images/ai/apps/nm.png
     url: https://bot.n.cn/
     border: true
+  - name: Kimi
+    logo: /images/ai/apps/kimi.webp
+    url: https://www.kimi.com/
+    border: true
+  - name: Genspark
+    logo: /images/ai/apps/genspark.jpg
+    url: https://www.genspark.ai
   - name: Perplexity
     logo: /images/ai/apps/perplexity.webp
     url: https://www.perplexity.ai/
 
 developmentPlatforms: # 开发平台
-  - name: Coze
-    logo: /images/ai/apps/coze.webp
-    url: https://www.coze.com/space
+  - name: TRAE 轻量版
+    logo: /images/ai/apps/trae-light.ico
+    url: https://lite.trae.cn/
+    border: true
   - name: Dify
     logo: /images/ai/apps/dify.svg
     url: https://cloud.dify.ai/apps
@@ -441,6 +493,39 @@ developmentPlatforms: # 开发平台
     url: https://huggingface.co/
     border: true
     padding: 5
+  - name: 万智
+    logo: /images/ai/apps/wanzhi.png
+    url: https://www.wanzhi.com/
+    border: true
+  - name: Langflow
+    logo: /images/ai/apps/langflow.png
+    url: https://www.langflow.org/
+    border: true
+  - name: Flowise
+    logo: /images/ai/apps/flowise.png
+    url: https://flowiseai.com/
+    border: true
+  - name: OpenHands
+    logo: /images/ai/apps/openhands.svg
+    url: https://github.com/OpenHands/OpenHands
+    border: true
+    padding: 5
+
+vibeCoding: # 应用生成 / Vibe Coding
+  - name: Lovable
+    logo: /images/ai/apps/lovable.png
+    url: https://lovable.dev/
+    border: true
+  - name: v0
+    logo: /images/ai/apps/v0.png
+    url: https://v0.app/
+    border: true
+  - name: Replit
+    logo: /images/ai/apps/replit.png
+    url: https://replit.com/
+  - name: 秒哒
+    logo: /images/ai/apps/miaoda.png
+    url: https://www.miaoda.cn/
 
 audios: # 语音模型
   - name: 星火认知
@@ -464,12 +549,20 @@ audios: # 语音模型
     padding: 5
   - name: Azure AI 语音
     logo: /images/ai/models/microsoft.png
-    url: https://azure.microsoft.com/zh-cn/products/ai-services/ai-speech/
+    url: https://azure.microsoft.com/zh-cn/products/ai-foundry/tools/speech
   - name: 大饼 AI 变声
     logo: https://dubbing.tech/favicon.ico
     url: https://dubbing.tech/
     border: true
     padding: 5
+  - name: Fish Audio
+    logo: /images/ai/providers/fishaudio.png
+    url: https://fish.audio/
+    border: true
+  - name: MiniMax Audio
+    logo: /images/ai/providers/minimax.png
+    url: https://www.minimax.io/audio
+    border: true
 
 musics: # 音乐模型
   - name: Udio
@@ -513,6 +606,17 @@ musics: # 音乐模型
     url: https://www.aiva.ai/
     border: true
     padding: 5
+  - name: Mureka
+    logo: /images/ai/apps/mureka.ico
+    url: https://www.mureka.cn/
+    border: true
+  - name: 海绵音乐
+    logo: /images/ai/apps/haimian.png
+    url: https://www.haimian.com/
+  - name: Google Flow Music
+    logo: /images/ai/apps/flowmusic.png
+    url: https://www.flowmusic.app/
+    border: true
 
 visionImages:  # 视觉——图像模型
   - name: Diffusion
@@ -521,14 +625,13 @@ visionImages:  # 视觉——图像模型
     border: true
     padding: 5
   - name: Midjourney
-    logo: https://www.midjourney.com/public/apple-touch-icon.png
+    logo: /images/ai/models/midjourney.png
     url: https://www.midjourney.com/
     border: true
-  - name: DreamStudio
-    logo: https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/804f0e8b-0028-4262-a8b0-b9f1c5de72c0/favicon.ico?format=100w
-    url: https://dreamstudio.ai/
+  - name: Brand Studio
+    logo: /images/ai/apps/brandstudio.png
+    url: https://brandstudio.com/
     border: true
-    padding: 5
   - name: ClipDrop
     logo: https://clipdrop.co/favicon.ico
     url: https://clipdrop.co/
@@ -543,13 +646,13 @@ visionImages:  # 视觉——图像模型
     url: https://freepik.com/pikaso
   - name: Fal.ai
     logo: https://fal.ai/apple-touch-icon.png
-    url: https://fal.ai/dynamic
+    url: https://fal.ai/
   - name: Deep Dream
     logo: https://deepdreamgenerator.com/logo.svg
     url: https://deepdreamgenerator.com/
     border: true
     padding: 5
-  - name: Mangific
+  - name: Magnific
     logo: https://magnific.ai/logomagnific2.png
     url: https://magnific.ai/
     border: true
@@ -574,7 +677,7 @@ visionImages:  # 视觉——图像模型
   - name: 即梦 AI
     logo: https://lf3-lv-buz.vlabstatic.com/obj/image-lvweb-buz/common/images/dreamina-v5.ico
     url: https://jimeng.jianying.com/ai-tool/home
-  - name: Adobe Firelfy
+  - name: Adobe Firefly
     logo: https://www.adobe.com/favicon.ico
     url: https://www.adobe.com/products/firefly.html
     border: true
@@ -592,18 +695,27 @@ visionImages:  # 视觉——图像模型
     border: true
     padding: 5
   - name: Leonardo
-    logo: https://leonardo.ai/wp-content/uploads/2024/07/cropped-favicon-180x180.png
+    logo: https://leonardo.ai/images/leonardo_favicon.png
     url: https://leonardo.ai/
     border: true
     padding: 5
+  - name: FLUX (Black Forest Labs)
+    logo: /images/ai/apps/flux.png
+    url: https://bfl.ai/
+    border: true
+  - name: Ideogram
+    logo: /images/ai/apps/ideogram.png
+    url: https://ideogram.ai/
+    border: true
+  - name: Recraft
+    logo: /images/ai/apps/recraft.png
+    url: https://www.recraft.ai/
+    border: true
 
 visionVideos: # 视觉——视频模型
   - name: Synthesia
     logo: https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/664f0f482fa5a4d527d892bc_Favicon-Web-Security%201.png
     url: https://www.synthesia.io/
-  - name: Sora
-    logo: /images/ai/providers/openai.png
-    url: https://openai.com/sora/
   - name: Runway
     logo: https://app.runwayml.com/apple-touch-icon.png
     url: https://app.runwayml.com/
@@ -624,7 +736,7 @@ visionVideos: # 视觉——视频模型
     logo: https://d31rfu1d3w8e4q.cloudfront.net/static/apple-touch-icon.39c0aa0659e3.png
     url: https://replicate.com/lucataco/animate-diff
   - name: Kaiber
-    logo: https://www.kaiber.ai/wp-content/uploads/kiko-favicon-120x120.avif
+    logo: https://kaiber.ai/favicon.svg
     url: https://www.kaiber.ai/
     border: true
     padding: 5
@@ -639,6 +751,25 @@ visionVideos: # 视觉——视频模型
   - name: Viggle
     logo: https://viggle.ai/favicon.ico
     url: https://viggle.ai/
+  - name: 可灵 AI
+    logo: /images/ai/apps/kling.png
+    url: https://klingai.com/
+  - name: Vidu
+    logo: /images/ai/apps/vidu.png
+    url: https://www.vidu.cn/
+  - name: 海螺视频
+    logo: /images/ai/apps/hailuo-video.png
+    url: https://hailuoai.video/
+  - name: 通义万相
+    logo: /images/ai/apps/wan.ico
+    url: https://tongyi.aliyun.com/wan/
+  - name: PixVerse
+    logo: /images/ai/apps/pixverse.png
+    url: https://pixverse.ai/
+  - name: Higgsfield
+    logo: /images/ai/apps/higgsfield.png
+    url: https://higgsfield.ai/
+    border: true
 
 threeDModels: # 视觉—— 3D 模型
   - name: Tripo3D AI
@@ -652,14 +783,9 @@ threeDModels: # 视觉—— 3D 模型
     url: https://artefacts.ai/
     border: true
     padding: 5
-  - name: CSM AI
-    logo: /images/ai/apps/csm.png
-    url: https://www.csm.ai/
-    border: true
-    padding: 5
   - name: Luma AI
     logo: https://lumalabs.ai/favicons/favicon-black.ico
-    url: https://lumalabs.ai/genie?view=create
+    url: https://lumalabs.ai/?view=create
     border: true
     padding: 5
   - name: Spline AI
@@ -667,6 +793,18 @@ threeDModels: # 视觉—— 3D 模型
     url: https://spline.design/ai-generate
     border: true
     padding: 5
+  - name: Hyper3D Rodin
+    logo: /images/ai/apps/rodin.png
+    url: https://hyper3d.ai/zh
+    border: true
+  - name: Hi3D
+    logo: /images/ai/apps/hi3d.png
+    url: https://www.hitem3d.ai/
+    border: true
+  - name: 腾讯混元 3D
+    logo: /images/ai/apps/hunyuan3d.png
+    url: https://3d.hunyuan.tencent.com/
+    border: true
 
 digitalHumans: # 视觉——数字人
   - name: Heygen
@@ -690,10 +828,9 @@ digitalHumans: # 视觉——数字人
     border: true
     padding: 5
   - name: 商汤如影
-    logo: https://senseavatar.sensetime.com/upload/2023-05/168491896825964200.png
+    logo: /images/ai/apps/sensetime-avatar.ico
     url: https://senseavatar.sensetime.com/
     border: true
-    padding: 5
   - name: Synthesia
     logo: https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/664f0f482fa5a4d527d892bc_Favicon-Web-Security%201.png
     url: https://www.synthesia.io/
@@ -702,6 +839,14 @@ digitalHumans: # 视觉——数字人
     url: https://3d.kalidoface.com/
     border: true
     padding: 5
+  - name: 蝉镜
+    logo: /images/ai/apps/chanjing.ico
+    url: https://www.chanjing.cc/
+    border: true
+  - name: Hedra
+    logo: /images/ai/apps/hedra.png
+    url: https://www.hedra.com/
+    border: true
 
 designs: # 视觉 —— 设计
   - name: Gamma AI
@@ -722,6 +867,17 @@ designs: # 视觉 —— 设计
   - name: 歌者 PPT
     logo: https://gezhe.com/images/favicon.svg
     url: https://gezhe.com/
+  - name: Lovart
+    logo: /images/ai/apps/lovart.ico
+    url: https://www.lovart.ai/
+  - name: 腾讯妙境 Miora
+    logo: /images/ai/apps/miora.png
+    url: https://miora.design/
+    border: true
+  - name: Figma
+    logo: /images/ai/apps/figma.png
+    url: https://www.figma.com/
+    border: true
 
 industry: # 工业级
   - name: 盘古
@@ -733,9 +889,24 @@ datasets:
     logo: /images/ai/providers/modelscope.png
     url: https://www.modelscope.cn/datasets
 
-  - name: gitee 数据集
+  - name: 模力方舟数据集
     logo: /images/ai/providers/gitee-ai.png
-    url: https://ai.gitee.com/datasets
+    url: https://moark.com/datasets
+    border: true
+
+  - name: Hugging Face Datasets
+    logo: /images/ai/providers/huggingface.ico
+    url: https://huggingface.co/datasets
+    border: true
+
+  - name: Kaggle Datasets
+    logo: /images/ai/apps/kaggle.png
+    url: https://www.kaggle.com/datasets
+    border: true
+
+  - name: OpenDataLab
+    logo: /images/ai/apps/opendatalab.svg
+    url: https://opendatalab.com/
     border: true
 ---
 
@@ -772,6 +943,10 @@ AI 模型网页版对话应用，通常免费使用
 ## AI 开发平台
 
 <AIModels :list="$frontmatter.developmentPlatforms" />
+
+### 应用生成 / Vibe Coding
+
+<AIModels :list="$frontmatter.vibeCoding" />
 
 ## 音频模型
 
@@ -820,8 +995,8 @@ AI 模型网页版对话应用，通常免费使用
 <CardGrid>
   <LinkCard
     title="Cherry Studio"
-    icon="https://www.cherry-ai.com/assets/cherry-logo-CtmH594q.svg"
-    href="https://www.cherry-ai.com/"
+    icon="/images/ai/apps/cherry-studio.png"
+    href="https://www.cherryai.com.cn/"
     description="集多模型对话、知识库管理、AI 绘画、翻译等功能于一体的全能 AI 助手平台。"
   />
   <LinkCard
@@ -850,21 +1025,27 @@ AI 模型网页版对话应用，通常免费使用
   />
   <LinkCard
     title="AlphaBot"
-    icon="https://alphabot.x-pai.com/favicon-32x32.png"
+    icon="/images/ai/apps/alphabot.png"
     href="https://alphabot.x-pai.com/"
     description="智能股票分析助手，整合多源数据与AI分析技术，提供技术分析、预测和风险评估功能，帮助投资者做出数据驱动的交易决策"
   />
   <LinkCard
-    title="律己 AI"
-    icon="https://www.tensorbounce.com/logo.png"
-    href="https://www.tensorbounce.com/"
-    description="基于人工智能的法务大模型工具。"
+    title="LobeHub"
+    icon="/images/ai/apps/lobehub.png"
+    href="https://github.com/lobehub/lobehub"
+    description="开源 AI 客户端与 Agent 平台，支持多模型对话、知识库、插件与 MCP。"
   />
   <LinkCard
-    title="妙幕"
-    icon="https://smartsub.lxd.one/img/icon.png"
-    href="https://smartsub.lxd.one/"
-    description="音视频字幕生成与多语言翻译工具，支持多种格式，本地化处理，并提供丰富的自定义选项。"
+    title="Open WebUI"
+    icon="/images/ai/apps/open-webui.png"
+    href="https://github.com/open-webui/open-webui"
+    description="可自托管的 AI 对话界面，支持 Ollama 与 OpenAI 兼容 API，适合本地部署。"
+  />
+  <LinkCard
+    title="LibreChat"
+    icon="/images/ai/apps/librechat.png"
+    href="https://github.com/LibreChat-AI/LibreChat"
+    description="开源多模型聊天平台，支持自托管、插件与多用户。"
   />
 </CardGrid>
 
@@ -880,11 +1061,6 @@ AI 模型网页版对话应用，通常免费使用
     title="阿里云百炼" href="https://bailian.console.aliyun.com/?tab=mcp"
     icon="/images/ai/providers/bailian.png"
     description="阿里云相关产品的 MCP 服务"
-  />
-  <LinkCard
-    title="TokenFlux" href="https://tokenflux.ai/mcps"
-    icon="/images/ai/providers/tokenflux.png"
-    description="TokenFlux 的 MCP 市场"
   />
   <LinkCard
     title="蓝耘科技" href="https://mcp.lanyun.net/#/home"
@@ -903,13 +1079,13 @@ AI 模型网页版对话应用，通常免费使用
   />
   <LinkCard
     title="MCP.so" href="https://mcp.so/zh"
-    icon="https://mcp.so/_next/image?url=%2Flogo.png&w=64&q=75"
-    description="MCP.so 是一个第三方 MCP 市场，收录了 17000+ 个 MCP 服务器。"
+    icon="/images/ai/apps/mcp-so.png"
+    description="MCP.so 是一个第三方 MCP 市场，收录了数万个 MCP 服务器。"
   />
   <LinkCard
     title="Smithery.ai" href="https://smithery.ai/"
-    icon="https://smithery.ai/icon.svg?icon.2e4c651c.svg"
-    description="连接至拥有 3000+ 款 MCP 应用的市场。"
+    icon="/images/ai/apps/smithery.png"
+    description="MCP 公共注册表，2026 年 10 月起由 Arcade 提供支持。"
   />
   <LinkCard
     title="Glama.ai" href="https://glama.ai/"
@@ -922,14 +1098,29 @@ AI 模型网页版对话应用，通常免费使用
     description="服务器, 客户端, 使用案例, 工具和每周新闻通讯"
   />
   <LinkCard
-    title="Composio MCP" href="https://mcp.composio.dev/"
-    icon="https://mcp.composio.dev/_next/image?url=%2Fimages%2FComposioTransparent.png&w=640&q=75&dpl=dpl_5TDD5bsVTWD3ABFJTcPj1TMSyC3k"
-    description="Composio的MCP让您能够即时连接至100多个托管MCP服务器，内置认证功能"
+    title="Composio MCP" href="https://composio.dev/toolkits"
+    icon="/images/ai/apps/composio.svg"
+    description="Composio 的 MCP/API 工具集成平台，连接 100+ 托管 MCP 服务器，内置认证功能。"
   />
   <LinkCard
     title="Model Context Protocol Servers" href="https://github.com/modelcontextprotocol/servers"
     icon="https://modelcontextprotocol.io/mintlify-assets/_mintlify/favicons/mcp/nMRF3-ucbVB_YX-J/_generated/favicon/apple-touch-icon.png"
     description="MCP 开源社区的服务器集合"
+  />
+  <LinkCard
+    title="Official MCP Registry" href="https://registry.modelcontextprotocol.io/"
+    icon="/images/ai/apps/mcp-registry.png"
+    description="Model Context Protocol 官方注册表，提供公共 API 与服务器元数据。"
+  />
+  <LinkCard
+    title="Arcade" href="https://www.arcade.dev/"
+    icon="/images/ai/apps/arcade.png"
+    description="Agent 授权与工具调用平台，支持 Smithery 公共 Registry。"
+  />
+  <LinkCard
+    title="MCP Market" href="https://mcpmarket.com/"
+    icon="/images/ai/apps/mcp-market.ico"
+    description="MCP 服务器与应用目录，收录数万个工具与 Agent Skills。"
   />
 </CardGrid>
 
@@ -968,6 +1159,24 @@ AI 模型网页版对话应用，通常免费使用
     href="https://youtu-graphrag.vercel.app/docs/zh"
     description="基于图 Schema 实现垂直统一的图增强推理范式，将 GraphRAG 框架精巧地集成为一个以智能体为核心的有机整体。"
   />
+  <LinkCard
+    title="LightRAG"
+    icon="/images/ai/apps/lightrag.png"
+    href="https://github.com/HKUDS/LightRAG"
+    description="轻量的检索增强生成框架，结合图结构与向量检索。"
+  />
+  <LinkCard
+    title="GraphRAG"
+    icon="/images/ai/apps/graphrag.png"
+    href="https://microsoft.github.io/graphrag/"
+    description="微软开源的图增强 RAG 框架，适合全局理解与多跳推理。"
+  />
+  <LinkCard
+    title="LlamaIndex"
+    icon="/images/ai/apps/llamaindex.png"
+    href="https://www.llamaindex.ai/"
+    description="面向 LLM 的数据框架，专注文档索引、检索与 Agent。"
+  />
 </CardGrid>
 
 ### Office 插件
@@ -997,20 +1206,24 @@ AI 模型网页版对话应用，通常免费使用
     href="https://www.office-ai.cn/"
     description="免费的办公插件，在Office中提供AI问答、AI校对、AI排版、AI创作、AI数据处理等功能。"
   />
+  <LinkCard
+    title="讯飞智文"
+    icon="/images/ai/apps/xunfei-zhiwen.png"
+    href="https://zhiwen.xfyun.cn/"
+    description="讯飞推出的 AI 在线生成 PPT、Word 工具。"
+  />
 </CardGrid>
 
 ### 代码编辑器
 
 <AIModels :list="[
-  { name: 'Cursor', logo: 'https://cursor.com/marketing-static/icon-192x192.png', url: 'https://cursor.com/cn' },
-  { name: 'Windsurf', logo: 'https://windsurf.com/favicon.svg', url: 'https://windsurf.com/editor', border: true },
-  { name: 'Trae', logo: 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/favicon.png', href: 'https://www.trae.cn/' },
-  {
-    name: 'CodeBuddy',
-    logo: 'https://download.codebuddy.cn/web/website/91541fc9837f594933a81b4d19c295c075b3f329/assets/logo.svg',
-    url: 'https://www.codebuddy.cn/',
-  },
-  { name: 'ZCode', logo: 'https://zcode.z.ai/favicon-192x192.png', url: 'https://zcode.z.ai/cn'},
+  { name: 'Grok Build', logo: '/images/ai/providers/grok.png', url: 'https://grok.com/' },
+  { name: 'Devin Desktop', logo: '/images/ai/apps/devin.png', url: 'https://devin.ai/desktop', border: true },
+  { name: 'Trae', logo: 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/trae_website_prod_cn/favicon.png', url: 'https://www.trae.cn/' },
+  { name: 'WorkBuddy Code', logo: '/images/ai/apps/workbuddy-code.ico', url: 'https://workbuddy-code.com/' },
+  { name: 'Google Antigravity', logo: '/images/ai/apps/antigravity.png', url: 'https://antigravity.google/' },
+  { name: 'Kiro', logo: '/images/ai/apps/kiro.png', url: 'https://kiro.dev/', border: true },
+  { name: 'ZCode', logo: 'https://zcode.z.ai/favicon-192x192.png', url: 'https://zcode.z.ai/cn' },
   { name: 'Zed', logo: 'https://zed.dev/favicon_black_64.png', url: 'https://zed.dev/' },
   { name: 'Qoder', logo: 'https://qoder.cn/favIcon.svg', url: 'https://qoder.cn/' },
 ]" />
@@ -1028,12 +1241,19 @@ AI 模型网页版对话应用，通常免费使用
   <RepoCard repo="google-gemini/gemini-cli" />
   <RepoCard repo="github/copilot-cli" />
   <RepoCard repo="esengine/DeepSeek-Reasonix" />
-  <RepoCard repo="Hmbown/CodeWhale" />
+  <RepoCard repo="codewhale-hq/Codewhale" />
   <RepoCard repo="Kilo-Org/kilocode" />
   <RepoCard repo="Yeachan-Heo/oh-my-claudecode" />
   <RepoCard repo="can1357/oh-my-pi" />
-  <RepoCard repo="code-yeongyu/oh-my-opencode" />
+  <RepoCard repo="code-yeongyu/oh-my-openagent" />
   <RepoCard repo="Yeachan-Heo/oh-my-codex" />
+  <RepoCard repo="OpenHands/OpenHands" />
+  <RepoCard repo="cline/cline" />
+  <RepoCard repo="aaif-goose/goose" />
+  <RepoCard repo="Aider-AI/aider" />
+  <RepoCard repo="multica-ai/multica" />
+  <RepoCard repo="ProtonLumo/lumo-code" />
+  <RepoCard repo="stablyai/orca" />
 </CardGrid>
 
 ---
@@ -1051,21 +1271,34 @@ AI 模型网页版对话应用，通常免费使用
 
 <CardGrid>
   <RepoCard repo="langchain-ai/langchain" />
+  <RepoCard repo="langflow-ai/langflow" />
+  <RepoCard repo="crewAIInc/crewAI" />
   <RepoCard repo="affaan-m/ECC" />
   <RepoCard repo="x1xhlol/system-prompts-and-models-of-ai-tools" />
-  <RepoCard repo="jlowin/fastmcp" />
+  <RepoCard repo="PrefectHQ/fastmcp" />
   <RepoCard repo="openai/tiktoken"/>
   <RepoCard repo="nexu-io/open-design" />
   <RepoCard repo="bytedance/deer-flow" />
   <RepoCard repo="headroomlabs-ai/headroom" />
   <RepoCard repo="firecrawl/firecrawl"/>
   <RepoCard repo="transitive-bullshit/agentic" />
+  <RepoCard repo="browser-use/browser-use" />
   <RepoCard repo="ruvnet/ruflo" />
   <RepoCard repo="cloudwego/eino" />
+  <RepoCard repo="ollama/ollama" />
+  <RepoCard repo="vllm-project/vllm" />
+  <RepoCard repo="BerriAI/litellm" />
+  <RepoCard repo="open-webui/open-webui" />
+  <RepoCard repo="lobehub/lobehub" />
+  <RepoCard repo="mem0ai/mem0" />
+  <RepoCard repo="microsoft/agent-framework" />
+  <RepoCard repo="google/adk-python" />
+  <RepoCard repo="google/ax" />
   <RepoCard repo="jingyaogong/minimind"/>
   <RepoCard repo="colbymchenry/codegraph" />
   <RepoCard repo="anthropics/skills" />
   <RepoCard repo="VoltAgent/awesome-design-md" />
+  <RepoCard repo="walidboulanouar/freefall" />
   <RepoCard repo="QuantumNous/new-api" />
   <RepoCard repo="666ghj/BettaFish"/>
   <RepoCard repo="shareAI-lab/share-best-prompt"/>
@@ -1074,7 +1307,12 @@ AI 模型网页版对话应用，通常免费使用
 ## 相关优质文章
 
 - [**《LLM Powered Autonomous Agents》 by Lilian Weng (OpenAI)** - 深入理解 LLM 驱动的自主 Agent 设计框架](https://lilianweng.github.io/posts/2023-06-23-agent/)
+- [**Building Effective AI Agents** by Anthropic - 构建高效 Agent 的实践指南](https://www.anthropic.com/research/building-effective-agents)
 - [**Prompt Engineering Guide** - 学习如何更好地设计提示词以提升 LLM 表现](https://www.promptingguide.ai/zh)
+- [**OpenAI Cookbook** - OpenAI 官方 API 与模型实践示例](https://cookbook.openai.com/)
+- [**Hugging Face AI Agents Course** - 免费学习如何构建 AI Agent](https://huggingface.co/learn/agents-course/unit0/introduction)
+- [**WaytoAGI** - 通往 AGI 之路，中文 AI 知识库与教程](https://www.waytoagi.com/)
+- [**State of AI Report 2026** - 年度 AI 研究与产业报告](https://www.stateof.ai/)
 - [Best 100+ Stable Diffusion Prompts - 100+ 最美的 Stable Diffusion 提示词](https://mpost.io/best-100-stable-diffusion-prompts-the-most-beautiful-ai-text-to-image-prompts)
 - [awesome-chatgpt-prompts - 优质的 ChatGPT 提示词](https://github.com/f/awesome-chatgpt-prompts)
 
