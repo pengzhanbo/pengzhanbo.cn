@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>webpack</title>
+    <link>https://pengzhanbo.cn/build-tools/webpack/</link>
+    <description>热爱生活</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 02 Nov 2025 06:43:52 +0000</lastBuildDate>
+    <generator>vuepress-theme-plume</generator>
+    <atom:link href="https://pengzhanbo.cn/build-tools/webpack/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>什么是 webpack ?</title>
+      <link>https://pengzhanbo.cn/build-tools/webpack/what-is-webpack/</link>
+      <guid isPermaLink="true">https://pengzhanbo.cn/build-tools/webpack/what-is-webpack/</guid>
+      <pubDate>Sat, 06 Jul 2024 23:25:40 +0000</pubDate>
+      <description>本质上，webpack 是一个用于现代 JavaScript 应用程序的 。 当 webpack 处理应用程序时，它会在内部从一个或多个入口点构建一个 依赖图(dependency graph) ， 然后将你项目中所需的每一个模块组合成一个或多个 bundles，它们均为静态资源，用于展示你的内容。 Webpack 解决了什么？ 在复杂的前端项目中，我...</description>
+      <dc:creator>鹏展博</dc:creator>
+    </item>
+  </channel>
+</rss>

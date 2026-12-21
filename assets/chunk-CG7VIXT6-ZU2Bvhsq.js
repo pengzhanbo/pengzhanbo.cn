@@ -1,0 +1,1 @@
+import{V as e}from"./chunk-NXZFCOWJ-4czSwTyi.js";import{t}from"./chunk-V3YWWTDH-LaV2LzJG.js";var n=t((t,n)=>{let r;return n===`sandbox`&&(r=e(`#i`+t)),e(n===`sandbox`?r.nodes()[0].contentDocument.body:`body`).select(`[id="${t}"]`)},`getDiagramElement`);export{n as t};
