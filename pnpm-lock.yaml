@@ -215,7 +215,7 @@ importers:
         version: 3.15.0
       katex:
         specifier: ^0.19.1
-        version: 0.19.1
+        version: 0.19.2
       mermaid:
         specifier: ^12.4.1
         version: 12.4.1
@@ -3209,6 +3209,10 @@ packages:
 
   katex@0.19.1:
     resolution: {integrity: sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==}
+    hasBin: true
+
+  katex@0.19.2:
+    resolution: {integrity: sha512-4r4PIvWU9ocypqm5oshBhZlpaXLcZe0Xij7w8bdryFC0XPpa2iBt6RrojtnrcpeWMQeMKTjscLRzsMnj6LMl3g==}
     hasBin: true
 
   keyv@5.6.0:
@@ -8101,6 +8105,10 @@ snapshots:
       commander: 15.1.0
 
   katex@0.19.1:
+    dependencies:
+      commander: 15.1.0
+
+  katex@0.19.2:
     dependencies:
       commander: 15.1.0
 
